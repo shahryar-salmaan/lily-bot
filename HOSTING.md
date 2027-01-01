@@ -50,10 +50,18 @@ On a hosting site Lily stays awake day and night, without your phone or computer
 
 ## Put a newer version there
 
-1. Under **Files**, download `data.json` first, to be safe. It holds everyone's points, pets and notes.
-2. Download [lily-hosting.zip](https://github.com/shahryar-salmaan/lily-bot/releases/download/newest/lily-hosting.zip) again, upload it under **Files** and unpack it over the old files.
-3. **Don't delete `data.json`.** It isn't in the zip, so unpacking leaves it alone.
-4. Restart her. The key and the other variables stay as they are.
+**With GitHub, the easy way.** Connect it once:
+
+1. Open **Settings**, then **GitHub**.
+2. Under **Repository** write `shahryar-salmaan/lily-bot`, or your own copy. The branch is `main`.
+3. Leave **Pull automatically at every restart** on and press **Connect**.
+4. Press **Pull now**, then restart her.
+
+From then on, every restart from the site's own button brings the newest Lily. The site says it only writes over files that are in the repository. `data.json` (everyone's points, pets and notes) isn't in it, so it stays.
+
+**With the zip.** Download [lily-hosting.zip](https://github.com/shahryar-salmaan/lily-bot/releases/download/newest/lily-hosting.zip) again, upload it under **Files**, unpack it over the old files and restart. Don't delete `data.json`.
+
+Either way, download `data.json` under **Files** now and then. If you changed Lily's own files on the site, an update takes your changes away: put your commands in new files, or use your own copy of the repository.
 
 ## Move her from a phone or computer and keep the points
 
