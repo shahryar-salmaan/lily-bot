@@ -46,7 +46,9 @@ cd ~/lily-bot-main && npm start
 
 She asks for the key, your Porch username and the sign her commands start with. Then add her to a group and write `/help`.
 
-She is awake as long as the program runs. Some phones put Termux to sleep, so a computer or a small server is better for day and night. There you can give the settings without a file: `PORCH_BOT_KEY`, `PORCH_PREFIX` (like `!`) and `PORCH_OWNER` (your Porch username). [GUIDE.md](GUIDE.md) explains every step.
+**Online, day and night, for free:** [HOSTING.md](HOSTING.md) shows how to put her on a free hosting site, step by step. Then she doesn't need your phone or computer, which some phones put to sleep anyway.
+
+[GUIDE.md](GUIDE.md) explains everything in more detail.
 
 > 🔑 **Never share `config.json`** (your secret key) or `data.json` (what Lily remembers). Git leaves them out by itself; the upload button on a website doesn't.
 

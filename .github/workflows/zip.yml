@@ -1,0 +1,19 @@
+# After every change: packs Lily as lily-hosting.zip, with index.js at the top, and puts it under Releases.
+name: Pack Lily
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: pack
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git archive --format=zip -o lily-hosting.zip HEAD
+      - run: |
+          gh release view newest >/dev/null 2>&1 || gh release create newest --title "Lily, the newest version" --notes "lily-hosting.zip is ready to upload to a hosting site. HOSTING.md explains how."
+          gh release upload newest lily-hosting.zip --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
