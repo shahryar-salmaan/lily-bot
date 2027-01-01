@@ -10,7 +10,14 @@ On a hosting site Lily stays awake day and night, without your phone or computer
 ## Start her
 
 1. Make an account on the site and create a new server.
-2. Choose to upload a file and pick `lily-hosting.zip`.
+2. Give it Lily's files, in one of two ways:
+   - **Import from GitHub**, if the site offers it. Use this address:
+
+     ```
+     https://github.com/shahryar-salmaan/lily-bot
+     ```
+
+   - Or **upload a file**: pick `lily-hosting.zip`.
 3. Under **Runtime** choose **Node.js**, version **22 or newer**.
 4. If it asks for a start file, write `index.js`.
 5. Create the server and open **Environment**. Press **Add variable** for each of these:
@@ -20,6 +27,16 @@ On a hosting site Lily stays awake day and night, without your phone or computer
    | `PORCH_BOT_KEY` | Lily's secret key. Mark it as secret if you can. |
    | `PORCH_PREFIX` | What commands start with, like `!` |
    | `PORCH_OWNER` | Your own **Porch** username, without @ |
+
+   Or open **Raw .env** and paste all three at once, with your own values:
+
+   ```
+   PORCH_BOT_KEY=porchbot_your_key
+   PORCH_PREFIX=!
+   PORCH_OWNER=your_username
+   ```
+
+   Write them only on the site, never in a file on GitHub.
 
 6. If Lily runs anywhere else, stop her there first (Ctrl+C). Two at once can answer twice.
 7. Press the round arrow to restart her and open **Console**. It should say:
